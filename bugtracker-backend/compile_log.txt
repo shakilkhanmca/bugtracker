@@ -1,0 +1,406 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.example:bugtracker >-----------------------
+[INFO] Building bugtracker 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ bugtracker ---
+[INFO] Deleting C:\Users\Ajay76\OneDrive - MSFT\Desktop\Internship_Projects\test\bugtracker-backend\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ bugtracker ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ bugtracker ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 31 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/CommentService.java:[34,16] cannot find symbol
+  symbol:   method setContent(java.lang.String)
+  location: variable comment of type com.bugtracker.model.Comment
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/CommentService.java:[35,16] cannot find symbol
+  symbol:   method setTicket(com.bugtracker.model.Ticket)
+  location: variable comment of type com.bugtracker.model.Comment
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/CommentService.java:[36,16] cannot find symbol
+  symbol:   method setAuthor(com.bugtracker.model.User)
+  location: variable comment of type com.bugtracker.model.Comment
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[33,67] cannot find symbol
+  symbol:   method getProjectId()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[37,38] cannot find symbol
+  symbol:   method getTitle()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[38,44] cannot find symbol
+  symbol:   method getDescription()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[39,15] cannot find symbol
+  symbol:   method setProject(com.bugtracker.model.Project)
+  location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[40,15] cannot find symbol
+  symbol:   method setReporter(com.bugtracker.model.User)
+  location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[42,26] cannot find symbol
+  symbol:   method getPriority()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[43,63] cannot find symbol
+  symbol:   method getPriority()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[46,26] cannot find symbol
+  symbol:   method getStatus()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[47,59] cannot find symbol
+  symbol:   method getStatus()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[50,26] cannot find symbol
+  symbol:   method getDueDate()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[51,44] cannot find symbol
+  symbol:   method getDueDate()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[54,26] cannot find symbol
+  symbol:   method getAssigneeUsername()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[54,74] cannot find symbol
+  symbol:   method getAssigneeUsername()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[55,72] cannot find symbol
+  symbol:   method getAssigneeUsername()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[57,19] cannot find symbol
+  symbol:   method setAssignee(com.bugtracker.model.User)
+  location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[70,26] cannot find symbol
+  symbol:   method getTitle()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[71,42] cannot find symbol
+  symbol:   method getTitle()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[72,26] cannot find symbol
+  symbol:   method getDescription()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[73,48] cannot find symbol
+  symbol:   method getDescription()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[74,26] cannot find symbol
+  symbol:   method getStatus()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[75,59] cannot find symbol
+  symbol:   method getStatus()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[76,26] cannot find symbol
+  symbol:   method getPriority()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[77,63] cannot find symbol
+  symbol:   method getPriority()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[78,26] cannot find symbol
+  symbol:   method getDueDate()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[79,44] cannot find symbol
+  symbol:   method getDueDate()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[81,26] cannot find symbol
+  symbol:   method getAssigneeUsername()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[82,72] cannot find symbol
+  symbol:   method getAssigneeUsername()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[84,19] cannot find symbol
+  symbol:   method setAssignee(com.bugtracker.model.User)
+  location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[95,20] cannot find symbol
+  symbol:   method getReporter()
+  location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[96,27] cannot find symbol
+  symbol:   method getProject()
+  location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[51,49] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[58,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[64,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[70,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[33,39] cannot find symbol
+  symbol:   method getName()
+  location: variable projectRequest of type com.bugtracker.payload.request.ProjectRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[34,46] cannot find symbol
+  symbol:   method getDescription()
+  location: variable projectRequest of type com.bugtracker.payload.request.ProjectRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[35,16] cannot find symbol
+  symbol:   method setOwner(com.bugtracker.model.User)
+  location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[36,16] cannot find symbol
+  symbol:   method getMembers()
+  location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[61,16] cannot find symbol
+  symbol:   method getMembers()
+  location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[69,16] cannot find symbol
+  symbol:   method getMembers()
+  location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[33,21] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[34,21] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[35,21] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[36,21] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[44,69] cannot find symbol
+  symbol:   method getUsername()
+  location: variable loginRequest of type com.bugtracker.payload.request.LoginRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[44,97] cannot find symbol
+  symbol:   method getPassword()
+  location: variable loginRequest of type com.bugtracker.payload.request.LoginRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[63,58] cannot find symbol
+  symbol:   method getUsername()
+  location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[66,27] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[69,55] cannot find symbol
+  symbol:   method getEmail()
+  location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[72,27] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[76,43] cannot find symbol
+  symbol:   method getUsername()
+  location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[77,30] cannot find symbol
+  symbol:   method getEmail()
+  location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[78,45] cannot find symbol
+  symbol:   method getPassword()
+  location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[82,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/TicketController.java:[25,26] cannot find symbol
+  symbol:   method getProjectId()
+  location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/TicketController.java:[49,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String
+  reason: actual and formal argument lists differ in length
+[INFO] 59 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.925 s
+[INFO] Finished at: 2026-02-08T09:53:24+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project bugtracker: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/CommentService.java:[34,16] cannot find symbol
+[ERROR]   symbol:   method setContent(java.lang.String)
+[ERROR]   location: variable comment of type com.bugtracker.model.Comment
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/CommentService.java:[35,16] cannot find symbol
+[ERROR]   symbol:   method setTicket(com.bugtracker.model.Ticket)
+[ERROR]   location: variable comment of type com.bugtracker.model.Comment
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/CommentService.java:[36,16] cannot find symbol
+[ERROR]   symbol:   method setAuthor(com.bugtracker.model.User)
+[ERROR]   location: variable comment of type com.bugtracker.model.Comment
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[33,67] cannot find symbol
+[ERROR]   symbol:   method getProjectId()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[37,38] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[38,44] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[39,15] cannot find symbol
+[ERROR]   symbol:   method setProject(com.bugtracker.model.Project)
+[ERROR]   location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[40,15] cannot find symbol
+[ERROR]   symbol:   method setReporter(com.bugtracker.model.User)
+[ERROR]   location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[42,26] cannot find symbol
+[ERROR]   symbol:   method getPriority()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[43,63] cannot find symbol
+[ERROR]   symbol:   method getPriority()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[46,26] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[47,59] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[50,26] cannot find symbol
+[ERROR]   symbol:   method getDueDate()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[51,44] cannot find symbol
+[ERROR]   symbol:   method getDueDate()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[54,26] cannot find symbol
+[ERROR]   symbol:   method getAssigneeUsername()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[54,74] cannot find symbol
+[ERROR]   symbol:   method getAssigneeUsername()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[55,72] cannot find symbol
+[ERROR]   symbol:   method getAssigneeUsername()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[57,19] cannot find symbol
+[ERROR]   symbol:   method setAssignee(com.bugtracker.model.User)
+[ERROR]   location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[70,26] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[71,42] cannot find symbol
+[ERROR]   symbol:   method getTitle()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[72,26] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[73,48] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[74,26] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[75,59] cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[76,26] cannot find symbol
+[ERROR]   symbol:   method getPriority()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[77,63] cannot find symbol
+[ERROR]   symbol:   method getPriority()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[78,26] cannot find symbol
+[ERROR]   symbol:   method getDueDate()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[79,44] cannot find symbol
+[ERROR]   symbol:   method getDueDate()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[81,26] cannot find symbol
+[ERROR]   symbol:   method getAssigneeUsername()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[82,72] cannot find symbol
+[ERROR]   symbol:   method getAssigneeUsername()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[84,19] cannot find symbol
+[ERROR]   symbol:   method setAssignee(com.bugtracker.model.User)
+[ERROR]   location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[95,20] cannot find symbol
+[ERROR]   symbol:   method getReporter()
+[ERROR]   location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/TicketService.java:[96,27] cannot find symbol
+[ERROR]   symbol:   method getProject()
+[ERROR]   location: variable ticket of type com.bugtracker.model.Ticket
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[51,49] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[58,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[64,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/ProjectController.java:[70,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[33,39] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable projectRequest of type com.bugtracker.payload.request.ProjectRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[34,46] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable projectRequest of type com.bugtracker.payload.request.ProjectRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[35,16] cannot find symbol
+[ERROR]   symbol:   method setOwner(com.bugtracker.model.User)
+[ERROR]   location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[36,16] cannot find symbol
+[ERROR]   symbol:   method getMembers()
+[ERROR]   location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[61,16] cannot find symbol
+[ERROR]   symbol:   method getMembers()
+[ERROR]   location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/service/ProjectService.java:[69,16] cannot find symbol
+[ERROR]   symbol:   method getMembers()
+[ERROR]   location: variable project of type com.bugtracker.model.Project
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[33,21] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[34,21] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[35,21] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/security/services/UserDetailsImpl.java:[36,21] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.bugtracker.model.User
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[44,69] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable loginRequest of type com.bugtracker.payload.request.LoginRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[44,97] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable loginRequest of type com.bugtracker.payload.request.LoginRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[63,58] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[66,27] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[69,55] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[72,27] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[76,43] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[77,30] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[78,45] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable signUpRequest of type com.bugtracker.payload.request.SignupRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/AuthController.java:[82,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/TicketController.java:[25,26] cannot find symbol
+[ERROR]   symbol:   method getProjectId()
+[ERROR]   location: variable ticketRequest of type com.bugtracker.payload.request.TicketRequest
+[ERROR] /C:/Users/Ajay76/OneDrive - MSFT/Desktop/Internship_Projects/test/bugtracker-backend/src/main/java/com/bugtracker/controller/TicketController.java:[49,34] constructor MessageResponse in class com.bugtracker.payload.response.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

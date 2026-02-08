@@ -1,0 +1,32 @@
+﻿java : java 
+version "24" 
+2025-03-18
+At line:1 char:1
++ java -version 2> 
+java_version.txt; 
+javac -version 2> 
+javac_version.tx 
+...
++ ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~
+    + CategoryInfo 
+             : No  
+  tSpecified: (j   
+ ava version "2    
+4" 2025-03-18:    
+String) [], Re    
+moteException
+    + FullyQualifi 
+   edErrorId : Na  
+  tiveCommandErr   
+ or
+ 
+Java(TM) SE 
+Runtime 
+Environment (build 
+24+36-3646)
+Java HotSpot(TM) 
+64-Bit Server VM 
+(build 24+36-3646, 
+mixed mode, 
+sharing)
